@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Multiplication Using Function</title>
+</head>
+<body>
+    <h2>Multiplication Program in JavaScript</h2>
+
+    <label>Enter First Number:</label>
+    <input type="number" id="num1"><br><br>
+
+    <label>Enter Second Number:</label>
+    <input type="number" id="num2"><br><br>
+
+    <button onclick="showResult()">Multiply</button>
+
+    <h3 id="output"></h3>
+
+    <script>
+        // Function to multiply two numbers
+        function multiplyNumbers(a, b) {
+            return a * b;
+        }
+
+        // Function to get input values and display result
+        function showResult() {
+            let number1 = parseFloat(document.getElementById("num1").value);
+            let number2 = parseFloat(document.getElementById("num2").value);
+
+            if (isNaN(number1) || isNaN(number2)) {
+                document.getElementById("output").innerText = "Please enter both numbers.";
+                return;
+            }
+
+            let result = multiplyNumbers(number1, number2);
+            document.getElementById("output").innerText = 
+                ${number1} × ${number2} = ${result};
+        }
+    </script>
+</body>
+</html>
